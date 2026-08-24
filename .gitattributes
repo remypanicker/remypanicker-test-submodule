@@ -1,2 +1,2 @@
-*.bin filter=lfs diff=lfs merge=lfs -text
 normal.txt export-ignore
+*.bin -text
